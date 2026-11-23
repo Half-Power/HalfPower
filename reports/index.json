@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.24.1"
+    "version": "3.25.0"
   },
   "entries": [
+    {
+      "id": "20261123-000533-k99c",
+      "title": "Lightspeed Jack",
+      "commanders": [
+        "Lightspeed Jack"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-11-23T05:05:33.000Z",
+      "dateEnd": "2026-11-23T05:41:24.932Z",
+      "dateLabel": "11/23/2026, 12:05:33 AM - 11/23/2026, 12:41:24 AM",
+      "url": "https://Half-Power.github.io/HalfPower/?report=20261123-000533-k99c",
+      "publishedBy": "Half-Power",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 36,
+        "avgEnemySize": 54
+      }
+    },
     {
       "id": "20261113-213126-5061",
       "title": "Reven The Big Show",
