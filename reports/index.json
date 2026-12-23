@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261223-173417-mg5s",
+      "title": "Rosales Knight",
+      "commanders": [
+        "Rosales Knight"
+      ],
+      "guild": {
+        "id": "B7080D6D-0B42-E711-80D4-E4115BD76FFD",
+        "name": "Góds Of Wàr",
+        "tag": "War"
+      },
+      "dateStart": "2026-12-23T22:34:17.000Z",
+      "dateEnd": "2026-12-23T23:23:08.821Z",
+      "dateLabel": "12/23/2026, 5:34:17 PM - 12/23/2026, 6:23:08 PM",
+      "url": "https://Half-Power.github.io/HalfPower/?report=20261223-173417-mg5s",
+      "publishedBy": "Half-Power",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 61
+      }
+    },
     {
       "id": "20261123-000533-k99c",
       "title": "Lightspeed Jack",
