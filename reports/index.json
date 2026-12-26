@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261225-212422-df8w",
+      "title": "Jmbrage",
+      "commanders": [
+        "Jmbrage"
+      ],
+      "guild": {
+        "id": "203C51CC-BAA9-EE11-BA1F-124BD09C5957",
+        "name": "The Unemployed Blob",
+        "tag": "TUB"
+      },
+      "dateStart": "2026-12-26T02:24:22.000Z",
+      "dateEnd": "2026-12-26T03:29:01.353Z",
+      "dateLabel": "12/25/2026, 9:24:22 PM - 12/25/2026, 10:29:01 PM",
+      "url": "https://Half-Power.github.io/HalfPower/?report=20261225-212422-df8w",
+      "publishedBy": "Half-Power",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 23,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 46
+      }
+    },
+    {
       "id": "20261223-173417-mg5s",
       "title": "Rosales Knight",
       "commanders": [
